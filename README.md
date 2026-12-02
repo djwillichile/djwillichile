@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663098816910/HSpOLyHiqSPjQNCM.png" alt="Guillermo Fuentes Jaque Banner">
+  <img src="./assets/banner.jpg" alt="Guillermo Fuentes Jaque Banner">
 </p>
 
 # Guillermo S. Fuentes Jaque
@@ -24,13 +24,16 @@ Como **Consultor Senior** y **Coordinador Académico**, mi trabajo abarca desde 
 `ArcGIS Pro/Online` `QGIS` `Google Earth Engine` `PostGIS` `GRASS` `SAGA` `FRAGSTATS`
 
 **Ciencia de Datos & ML:**
-`Python (Scikit-Learn, GeoPandas, Rasterio)` `R (Tidyverse, Caret, Shiny)` `SQL` `XGBoost` `SHAP`
+`Python (Scikit-Learn, GeoPandas, Rasterio)` `R (Tidyverse, Caret, Shiny)` `SQL` `XGBoost` `SHAP` `Jupyter`
 
 **Modelamiento Ambiental:**
 `MODFLOW` `WEAP` `CALPUFF` `AERMOD` `OpenAir (R)` `Stella` `Vensim`
 
 **BI & Desarrollo Web:**
 `Power BI` `R Shiny` `Leaflet` `React` `JavaScript` `HTML/CSS`
+
+**Reproducibilidad & Automatización:**
+`Git` `GitHub Actions` `Markdown`
 
 ---
 
@@ -39,6 +42,10 @@ Como **Consultor Senior** y **Coordinador Académico**, mi trabajo abarca desde 
 #### 🛰️ [Monitoreo del Desierto Florido en la cuenca del Huasco](https://github.com/djwillichile/geoia-bloom-huasco)
 **Teledetección aplicada a eventos de floración en ecosistemas áridos**
 Flujo reproducible con MODIS MOD13Q1, Google Earth Engine y Python para construir climatologías NDVI, calcular anomalías y cuantificar eventos de bloom entre 2000–2026. Conecta monitoreo satelital, análisis temporal y comunicación científica aplicada a ecosistemas áridos.
+
+#### 🌾 [GeoAI para detección de cambios en uso de suelo](https://github.com/djwillichile/geoai-landuse-change)
+**Pipeline escalable con Sentinel-2 para Land Use / Land Cover Change**
+Iniciativa de I+D de ICTA que combina imágenes Sentinel-2, flujos de clasificación supervisada y técnicas de GeoAI para detectar y cuantificar cambios de cobertura y uso de suelo. Diseñado para escalar sobre regiones extensas y entregar productos cartográficos reproducibles.
 
 #### 💧 [Análisis hidrometeorológico de Chile](https://github.com/djwillichile/analisis-hidrometeorologico-chile)
 **Análisis hidroclimático reproducible de Chile central (2015–2024)**
