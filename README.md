@@ -63,9 +63,17 @@ Convierte series mensuales en series diarias preservando propiedades estadístic
 **Paquete R para distribución espacial de variables ambientales**
 Implementa GWR (Geographically Weighted Regression) con procesamiento en paralelo, downscaling, imputación espacial y preparación de capas predictoras para modelación ambiental.
 
-#### 🌱 [spAgroClimate — Indicadores agroclimáticos en R](https://github.com/djwillichile/paquetes-spAgroClimate)
-**Librería de R especializada en análisis agroclimático**
-Automatización de indicadores agroclimáticos (horas frío, acumulación térmica) para la agricultura de precisión. Proyecto en evolución activa orientado a uso en campo y docencia.
+#### ☀️ [EarthFlux — Balance de energía y agua desde teledetección](https://github.com/djwillichile/EarthFlux)
+**Paquete R para evapotranspiración actual con METRIC + MODIS + GWR**
+Modela flujos de energía y agua en superficie a partir de datos de observación de la Tierra, con evapotranspiración actual (ETa) como primer objetivo vía METRIC. Representa el forzamiento meteorológico como superficies espaciales (ej. GWR) en vez de una sola estación. Reproducible, probado y diagnóstico-primero. Versión experimental 0.1.0, en desarrollo activo.
+
+#### 🌱 [thermify — Índices térmicos agroclimáticos en R](https://github.com/djwillichile/thermify)
+**Horas frío, chill portions y grados-día en una sola llamada R**
+Calcula acumulación de calor (GDD) y frío invernal (chilling hours, chill units, chill portions) desde datos horarios, diarios o climatologías mensuales (WorldClim) con densificación temporal. Escala desde una estación hasta una región completa. Pensado para agronomía, fenología y estudios de cambio climático.
+
+#### 🧪 [spAgroClimate — Paquete agroclimático base en R](https://github.com/djwillichile/paquetes-spAgroClimate)
+**Librería precursora de indicadores agroclimáticos**
+Trabajo base sobre el que se construye la línea agroclimática del portafolio. En evolución; para uso productivo se recomienda [thermify](https://github.com/djwillichile/thermify).
 
 ---
 
@@ -118,6 +126,18 @@ Recurso técnico reproducible sobre estrategias para el manejo de valores ausent
 #### 🧑‍🏫 [Aplicaciones y Tecnologías Web — USS](https://github.com/djwillichile/webapps-uss)
 **Material docente del curso**
 Repositorio de apoyo a la asignatura, con ejercicios y proyectos demostrativos para estudiantes.
+
+#### 🌐 [API REST en Python + Cloudflare — USS](https://github.com/djwillichile/api-rest-python-cloudflare-uss)
+**Ejemplo docente de API REST desplegada en Cloudflare**
+Pieza de curso que muestra cómo publicar una API en Python con despliegue serverless en Cloudflare, para estudiantes de aplicaciones web.
+
+#### 🧰 [Solemne 3 — API demo](https://github.com/djwillichile/solemne3-api-demo)
+**API REST pública en Python para evaluación de curso**
+Ejemplo de referencia para la evaluación Solemne 3: estructura mínima de una API en producción con endpoints documentados.
+
+#### 🧠 [IA-LAB-9](https://github.com/djwillichile/IA-LAB-9)
+**Laboratorio de Inteligencia Artificial**
+Notebook ejecutado del laboratorio 9 del curso, con desarrollo y resultados paso a paso.
 
 </details>
 
